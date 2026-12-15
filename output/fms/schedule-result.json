@@ -1,0 +1,26 @@
+{
+  "check": {
+    "id": "7261b59b81995fd2b645aeaa4d42f165d059211e77a420d8171f7d18e4b513ee:1796976720000",
+    "source": "scheduled",
+    "status": "succeeded",
+    "startedAt": "2026-12-11T15:12:00.023",
+    "finishedAt": "2026-12-11T15:12:00.042",
+    "examined": 1,
+    "submitted": 0,
+    "failed": 0
+  },
+  "scheduleKey": "fms.badge-expiry",
+  "occurrenceStatuses": [
+    "succeeded",
+    "skipped",
+    "skipped",
+    "skipped",
+    "skipped",
+    "skipped",
+    "skipped",
+    "skipped",
+    "skipped",
+    "skipped"
+  ],
+  "inboxCount": 1
+}

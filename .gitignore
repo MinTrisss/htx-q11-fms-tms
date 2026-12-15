@@ -1,0 +1,60 @@
+
+# Dependencies
+node_modules/
+
+# Build and testing
+dist/
+coverage/
+
+# Local configuration and secrets
+/config.yml
+/config.toml
+.env
+.env.*
+
+# Allow environment templates
+!.env.example
+!.env.template
+
+# Local application state
+/storage/
+/database.sqlite
+/database.sqlite-journal
+/database.sqlite-wal
+/database.sqlite-shm
+/database/*/collections/
+
+# Additional local database files
+*.sqlite
+*.sqlite3
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# AI Agent local configuration
+/.agents/*
+!/.agents/rules/
+/.claude/skills/
+/.agent-annotations/
+
+# Logs
+*.log
+
+# Generated screenshots
+/output/screenshots/
+
+# Local backups
+/backups/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
